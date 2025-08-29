@@ -1,0 +1,193 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  background: #f0f2f5;
+  color: #333;
+}
+
+/* ================= Join Page ================= */
+.join-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+background: linear-gradient(135deg, #d18ac2 0%, #6d8ac7 100%);
+}
+
+.join-form {
+  background: rgba(255, 255, 255, 0.2); /* transparent white */
+  backdrop-filter: blur(10px); /* blur effect */
+  -webkit-backdrop-filter: blur(10px); /* for Safari */
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+
+  width: 30%;        /* decrease width */
+  max-width: 500px;  /* optional - prevents it from being too large */
+  margin: 0 auto;    /* center it horizontally */
+}
+
+
+.join-form h1 {
+  margin-bottom: 1.5rem;
+  color: #7755b6;
+}
+
+.join-form input {
+  width: 100%;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.join-form button {
+  width: 100%;
+  padding: 0.75rem;
+  background-color: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.join-form button:hover {
+  background-color: #357abd;
+}
+
+/* ================= Editor Page ================= */
+.editor-container {
+  display: flex;
+  height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  padding: 1.5rem;
+  background-color: #2c3e50;
+  color: #ecf0f1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;  /* ✅ adds spacing between Copy ID, Users list, and Language selector */
+}
+
+
+.sidebar h2 {
+  margin-bottom: 1rem;
+}
+
+.copy-button {
+  padding: 0.5rem 1rem;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.copy-button:hover {
+  background-color: #2980b9;
+}
+
+.leave-button {
+  margin-top: 1rem;
+  width: 100%;
+  padding: 0.75rem;
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.leave-button:hover {
+  background-color: #ab2a1c;
+}
+
+/* Editor Wrapper */
+.editor-wrapper {
+  flex-grow: 1;
+  background-color: #fff;
+  padding: 20px;
+}
+.join-container {
+  display: flex;
+  flex-direction: column; /* stack elements vertically */
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.join-form h2 {
+  margin-bottom: 1rem; /* adds gap below the heading */
+}
+
+
+.welcome-box {
+  margin-bottom: 20px;
+}
+
+.welcome-text {
+  color: white;
+  font-size: 2rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* ================= Run Section ================= */
+.run-section {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px; /* spacing between button and output */
+  margin: 10px 0;
+}
+
+.run-btn {
+  background-color: #2c3eec;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.run-btn:hover {
+  background-color: #1b27b5;
+  box-shadow: 0 6px 8px rgba(0,0,0,0.2);
+  transform: translateY(-2px);
+}
+
+.run-btn:active {
+  transform: translateY(1px);
+  box-shadow: 0 3px 5px rgba(0,0,0,0.15);
+}
+
+/* Output Console */
+.output-console {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  height: 200px;
+  background: #f8f9fa;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  color: #333;
+  white-space: pre-wrap;
+}
+
